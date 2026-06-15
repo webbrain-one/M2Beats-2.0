@@ -51,7 +51,16 @@ python test.py --checkpoint checkpoints/params.pt --test AIST_M2B_2/train_data_s
 ### Testing on Your Own Data
 If you want to test on your own data, you need to extract 2D human keypoints from video data beforehand. We recommend using [mmpose](https://github.com/open-mmlab/mmpose).
 
----
+## Citation
 
-More details will be available once our paper is published!
+If you find this work useful, please cite:
 
+```bibtex
+@article{zhang2025m2beats,
+  title={M2Beats 2.0: When motion meets beats in short-form videos twice},
+  author={Zhang, Yongchang and Lv, Ao and He, Shuai and Zhang, Haiyang and Ming, Anlong},
+  journal={Pattern Recognition},
+  pages={111967},
+  year={2025},
+  publisher={Elsevier}
+}
